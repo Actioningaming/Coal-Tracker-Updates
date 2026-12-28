@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/Actioningaming/Coal-Tracker-Updates/releases/download/1.0.1/CoalTracker.apk",
-  "notes": "Updated receipt vault and self-updater."
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/Actioningaming/Coal-Tracker-Updates/releases/download/1.1.2/CoalTracker.apk",
+  "notes": "Fixed update loop and added auto-check on launch."
 }
