@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/Actioningaming/Coal-Tracker-Updates/releases/download/1.1.2/CoalTracker.apk",
-  "notes": "Fixed update loop and added auto-check on launch."
+  "versionCode": 5,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/Actioningaming/Coal-Tracker-Updates/releases/download/1.1.3/CoalTracker.apk",
+  "notes": "Fixed duplicate leases, parties, and entries on backup/sync."
 }
