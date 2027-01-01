@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/Actioningaming/Coal-Tracker-Updates/releases/download/1.1.4/CoalTracker.apk",
-  "notes": "Added yellow low-confidence receipt OCR warnings and a tap-to-sync status badge."
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/Actioniningaming/Coal-Tracker-Updates/releases/download/1.1.5/CoalTracker.apk",
+  "notes": "In-place editing for saved entries and Bill Vault receipts."
 }
